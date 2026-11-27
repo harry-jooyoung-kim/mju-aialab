@@ -831,6 +831,27 @@ const data = {
         "ko": ""
       },
       "image": "assets/img-1792407874694-0rxgglg9.jpg"
+    },
+    {
+      "slug": "heeyun-kim",
+      "category": "intern",
+      "name": {
+        "en": "Heeyun Kim",
+        "ko": "김희윤"
+      },
+      "role": {
+        "en": "Research Intern (2026.11 ~)",
+        "ko": "학부연구생 (2026.11 ~)"
+      },
+      "focus": {
+        "en": "",
+        "ko": ""
+      },
+      "bio": {
+        "en": "",
+        "ko": ""
+      },
+      "image": "assets/img-1795746980513-3v2r7l65.jpg"
     }
   ],
   "alumni": [
@@ -977,7 +998,7 @@ const data = {
       "year": "2026",
       "title": "Can You Smell the Story? Perceived Correspondence Between Text Prompts and Computationally Generated Scents",
       "authors": "Kim, Y., Jung, S., Kim, M., Han, S., & Kim, J.",
-      "venue": "International Journal of Human-Computer Studies",
+      "venue": "International Journal of Human–Computer Interaction",
       "url": "",
       "note": "under review",
       "patentNumber": ""
@@ -1009,12 +1030,12 @@ const data = {
     },
     {
       "slug": "scentbias-paper",
-      "cat": "intl-conference",
+      "cat": "intl-journal",
       "area": "olfactory-ai",
       "year": "2026",
       "title": "Smells Like Bias: Evaluating Demographic Differentiation and Stereotype-Related Failures in LLM-Based Text-to-Scent Generation",
       "authors": "Lee, S., Kim, J.",
-      "venue": "-",
+      "venue": "Scientific Reports",
       "url": "",
       "note": "under review",
       "patentNumber": ""
@@ -1052,7 +1073,7 @@ const data = {
       "year": "2026",
       "title": "Cross-ROI Ensemble for Robust Contactless Palm Recognition with Landmark-Free ROI Extraction",
       "authors": "Kim, K. & Kim, J.",
-      "venue": "Neurocomputing",
+      "venue": "Applied Soft Computing",
       "url": "",
       "note": "under review",
       "patentNumber": ""
@@ -1356,7 +1377,7 @@ const data = {
         "en": "Excellence Award at the 2026 DMC Innovation Camp Startup Competition",
         "ko": "2026 DMC이노베이션캠프 창업경진대회 최우수상 수상"
       },
-      "image": "assets/event-dmc-innovation-camp-2026.jpg",
+      "image": "assets/img-1795746800607-0t1wf2uz.jpg",
       "text": {
         "en": "Our lab won the Excellence Award at the 2026 DMC Innovation Camp Startup Competition, hosted by the DMC Industry-Academia Foundation and DMC Conet at the DMC High-Tech Industry Center.",
         "ko": "DMC산학진흥재단과 디엠씨코넷이 DMC첨단산업센터에서 개최한 '2026 DMC이노베이션캠프' 창업경진대회에서 우리 연구실이 최우수상을 수상했습니다."
