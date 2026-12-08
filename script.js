@@ -248,6 +248,52 @@ const data = {
   ],
   "projects": [
     {
+      "slug": "krafton-medical-assessment-pilot",
+      "area": "game-ai",
+      "period": "2026.10.01-2027.02.28",
+      "stageColor": "green",
+      "title": {
+        "en": "KRAFTON Research Collaboration Program: 의대 평가 도구 파일럿 연구개발",
+        "ko": "KRAFTON Research Collaboration Program: 의대 평가 도구 파일럿 연구개발"
+      },
+      "type": {
+        "en": "기업 연구과제",
+        "ko": "기업 연구과제"
+      },
+      "stage": {
+        "en": "진행 중 (연구책임자)",
+        "ko": "진행 중 (연구책임자)"
+      },
+      "desc": {
+        "en": "KRAFTON Research Collaboration Program 의대 평가 도구 파일럿 연구개발용역",
+        "ko": "KRAFTON Research Collaboration Program 의대 평가 도구 파일럿 연구개발용역"
+      },
+      "image": "assets/img-1783071551222-mbseuq0n.jpg"
+    },
+    {
+      "slug": "ai-competency-assessment",
+      "area": "applied-ai",
+      "period": "2026.10.01-2026.12.31",
+      "stageColor": "green",
+      "title": {
+        "en": "AI 역량진단도구(교수·학생용) 개발 연구",
+        "ko": "AI 역량진단도구(교수·학생용) 개발 연구"
+      },
+      "type": {
+        "en": "교내 연구과제",
+        "ko": "교내 연구과제"
+      },
+      "stage": {
+        "en": "진행 중 (참여연구자)",
+        "ko": "진행 중 (참여연구자)"
+      },
+      "desc": {
+        "en": "교원 및 학생 맞춤형 AI 역량진단도구 구축·운영",
+        "ko": "교원 및 학생 맞춤형 AI 역량진단도구 구축·운영"
+      },
+      "image": "assets/project-mju-internal.jpg"
+    },
+    {
       "slug": "game-rating-agent",
       "area": "game-ai",
       "period": "2026.04.01-2030.03.31",
@@ -1087,7 +1133,8 @@ const data = {
       "authors": "Kim, J., Oh, K., & Oh, B. S.",
       "venue": "IEEE Access",
       "url": "",
-      "note": "under revision",
+      "date": "2026.12",
+      "note": "SCIE, 2025 IF: 4.2",
       "patentNumber": ""
     },
     {
@@ -1395,6 +1442,34 @@ const data = {
       "text": {
         "en": "Our paper, \"Structurally Valid Text-to-Scent Generation for Olfactory Entertainment Media,\" has been accepted for publication in Entertainment Computing (SCIE Journal, 2025 IF: 2.4).",
         "ko": "우리 연구실의 논문 \"Structurally Valid Text-to-Scent Generation for Olfactory Entertainment Media\"가 Entertainment Computing (SCIE Journal, 2025 IF: 2.4) 에 게재 승인되었습니다."
+      }
+    },
+    {
+      "slug": "stanford-symposium-2026",
+      "cat": "conference",
+      "date": "2026.11.16",
+      "title": {
+        "en": "Presentation at the Stanford Research Symposium on Human Connection for Learning in the Age of AI",
+        "ko": "Stanford 연구 심포지엄 \"Human Connection for Learning in the Age of AI\" 발표"
+      },
+      "image": "assets/stanford.jpeg",
+      "text": {
+        "en": "Prof. Jooyoung Kim presented in the session \"AI as a New Tool for Understanding Relational Dynamics\" at the Research Symposium \"Human Connection for Learning in the Age of AI\" (November 16–17, 2026), hosted by the Stanford Accelerator for Learning in collaboration with Yonsei University.",
+        "ko": "김주영 교수가 Stanford Accelerator for Learning과 연세대학교가 공동 주최한 연구 심포지엄 \"Human Connection for Learning in the Age of AI\"(2026년 11월 16–17일)의 \"AI as a New Tool for Understanding Relational Dynamics\" 세션에서 발표를 진행했습니다."
+      }
+    },
+    {
+      "slug": "ieee-access-nacore-accepted",
+      "cat": "team",
+      "date": "2026.12.02",
+      "title": {
+        "en": "IEEE Access Paper Accepted in December 2026",
+        "ko": "IEEE Access 저널 논문 게재 승인"
+      },
+      "image": "assets/nacore-accepted-pipeline.jpg",
+      "text": {
+        "en": "Our paper, \"Multi-context Perfume Note Prediction with Review-scaled Labels and Note–Accord Co-occurrence Gating,\" has been accepted for publication in IEEE Access (SCIE Journal, 2025 IF: 4.2).",
+        "ko": "우리 연구실의 논문 \"Multi-context Perfume Note Prediction with Review-scaled Labels and Note–Accord Co-occurrence Gating\"이 IEEE Access (SCIE Journal, 2025 IF: 4.2) 에 게재 승인되었습니다."
       }
     }
   ],
