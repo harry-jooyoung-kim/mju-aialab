@@ -1056,9 +1056,10 @@ const data = {
       "year": "2027",
       "title": "From Recipe to Cartridge: A Compact Blend Basis for Text-to-Scent Rendering",
       "authors": "Kim, S., Kim, J.",
-      "venue": "-",
+      "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2027)",
       "url": "",
-      "note": "under review",
+      "date": "2026.12",
+      "note": "한국정보과학회 최우수학술대회",
       "patentNumber": ""
     },
     {
@@ -1470,6 +1471,20 @@ const data = {
       "text": {
         "en": "Our paper, \"Multi-context Perfume Note Prediction with Review-scaled Labels and Note–Accord Co-occurrence Gating,\" has been accepted for publication in IEEE Access (SCIE Journal, 2025 IF: 4.2).",
         "ko": "우리 연구실의 논문 \"Multi-context Perfume Note Prediction with Review-scaled Labels and Note–Accord Co-occurrence Gating\"이 IEEE Access (SCIE Journal, 2025 IF: 4.2) 에 게재 승인되었습니다."
+      }
+    },
+    {
+      "slug": "chi-2027-accepted",
+      "cat": "conference",
+      "date": "2026.12.19",
+      "title": {
+        "en": "One Paper Accepted to CHI 2027",
+        "ko": "CHI 2027 논문 1편 게재 확정"
+      },
+      "image": "assets/img-1797637370697-ghccfcfi.jpg",
+      "text": {
+        "en": "Our paper, \"From Recipe to Cartridge: A Compact Blend Basis for Text-to-Scent Rendering,\" has been accepted to ACM CHI 2027 (KIISE Top-Rank Conference).",
+        "ko": "우리 연구실의 논문 \"From Recipe to Cartridge: A Compact Blend Basis for Text-to-Scent Rendering\"이 ACM CHI 2027 (한국정보과학회 최우수학술대회) 에 게재 확정되었습니다."
       }
     }
   ],
