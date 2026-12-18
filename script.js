@@ -1056,7 +1056,7 @@ const data = {
       "year": "2027",
       "title": "From Recipe to Cartridge: A Compact Blend Basis for Text-to-Scent Rendering",
       "authors": "Kim, S., Kim, J.",
-      "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2027)",
+      "venue": "ACM CHI 2027",
       "url": "",
       "date": "2026.12",
       "note": "한국정보과학회 최우수학술대회",
@@ -1594,6 +1594,11 @@ function alumniCard(a) {
   </div>`;
 }
 
+// Notes are stored in Korean; translate known labels for the English view
+const NOTE_EN = { '한국정보과학회 최우수학술대회':'KIISE Top-Rank Conference', '한국정보과학회 우수학술대회':'KIISE High-Rank Conference' };
+function noteText(note) {
+  return lang === 'en' ? (NOTE_EN[note] || note) : note;
+}
 function pubRow(p) {
   const catLabel = t(`publications.tabs.${p.cat}`) || p.cat;
   const linkBtn = p.url
@@ -1607,7 +1612,7 @@ function pubRow(p) {
       <p style="font-size:14px;color:var(--muted)">${p.venue}</p>
       ${p.patentNumber ? `<p style="font-size:13px;color:var(--muted);margin:3px 0">${t('publications.patentNo')}: <strong>${p.patentNumber}</strong></p>` : ''}
       ${p.applicationNumber ? `<p style="font-size:13px;color:var(--muted);margin:3px 0">${t('publications.applicationNo')}: <strong>${p.applicationNumber}</strong></p>` : ''}
-      ${p.note ? `<p style="font-size:12px;color:${/SCIE|우수학술대회/.test(p.note) ? 'var(--primary)' : 'var(--muted)'};font-weight:600;margin:4px 0">${p.note}</p>` : ''}
+      ${p.note ? `<p style="font-size:12px;color:${/SCIE|우수학술대회/.test(p.note) ? 'var(--primary)' : 'var(--muted)'};font-weight:600;margin:4px 0">${noteText(p.note)}</p>` : ''}
     </div>
     ${linkBtn}
   </article>`;
